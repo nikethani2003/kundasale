@@ -1,0 +1,43 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#map {
+  height: 100%;
+  width: 100%;
+}
+
+#locateBtn {
+  position: absolute;
+  bottom: 24px;
+  left: 12px;
+  z-index: 1000;
+  padding: 10px 14px;
+  background: #ffffff;
+  border: 2px solid rgba(0, 0, 0, 0.25);
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+#locateBtn:hover { background: #f0f0f0; }
+
+/* Permanent text labels */
+.map-label {
+  background: rgba(255, 255, 255, 0.85);
+  border: none;
+  border-radius: 3px;
+  box-shadow: none;
+  color: #1a1a1a;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 1px 6px;
+}
+.boundary-label {
+  background: transparent;
+  color: #b3261e;
+  font-size: 14px;
+  font-weight: 700;
+  text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff;
+}
